@@ -21,7 +21,7 @@ Todas las rutas configuradas son las siguientes:
 
 **Descripción:**
 Devuelve un objeto JSON con toda la información del Pokémon que coincida con el nombre introducido de forma exacta (sin importar mayúsculas o minúsculas).
-*Nota:* Según lo solicitado, esta ruta retorna directamente el objeto (no un array/lista), y el campo "name" ha sido ajustado para devolver únicamente el nombre en inglés (string), ignorando los demás idiomas.
+*Nota:* Retorna directamente el objeto para su tratamiento.
 
 ### 2. Búsqueda por Tipo
 **Ruta:** `/api/pokemon/type/<tipo>/`
